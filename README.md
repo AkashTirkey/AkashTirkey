@@ -7,7 +7,7 @@
 ## 🚀 About Me
 
 - 💼 Frontend Developer
-- 🌱 Currently learning advanced React and the MERN Stack
+- 🌱 Currently learning advanced React & Next.js
 - 🧠 Regularly practicing Data Structures & Algorithms
 - 🚀 Building projects to strengthen my frontend development skills
 - 🎯 Looking for Frontend Developer opportunities
